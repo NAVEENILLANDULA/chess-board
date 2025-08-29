@@ -1,0 +1,54 @@
+body{
+    display: flex;
+    justify-content: center;
+    margin-top: 100px;
+    flex-wrap: wrap;
+}
+.container{
+    border: 2px solid;
+    
+   
+    
+}
+.child{
+    display: flex;
+   
+}
+.subchild{
+  
+    width: 60px;
+    height: 60px;
+}
+.child-1>.subchild:nth-child(odd){
+     background-color: burlywood;
+}
+.child-2>.subchild:nth-child(even){
+    background-color: burlywood;
+}
+.child-3>.subchild:nth-child(odd){
+     background-color: burlywood;
+}
+.child-4>.subchild:nth-child(even){
+   background-color: burlywood;
+}
+.child-5>.subchild:nth-child(odd){
+     background-color: burlywood;
+}
+.child-6>.subchild:nth-child(even){
+   background-color: burlywood;
+}
+.child-7>.subchild:nth-child(odd){
+     background-color: burlywood;
+}
+.child-8>.subchild:nth-child(even){
+     background-color: burlywood;
+}
+.subchild>img{
+    padding: 8px;
+    
+}
+
+.subchild:hover{
+    background-color:lightgray;
+    transition: all 1s;
+}
